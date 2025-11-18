@@ -1,0 +1,403 @@
+ 
+
+
+.main-nav ul li {
+    /* به جای نمایش افقی (inline/flex)، آنها را به صورت عمودی نمایش دهید */
+    display: block; 
+    margin: 10px 0; /* فاصله عمودی بین آیتم‌های منو */
+}
+
+
+
+body {
+    background-color: #f4f7f6; /* پس‌زمینه بسیار روشن و ملایم */
+    direction: rtl; /* جهت‌دهی راست به چپ برای فارسی */
+    font-family: Tahoma, 'B Titr', Arial, sans-serif; /* فونت‌های تمیز و خوانا */
+    padding: 40px;
+}
+
+.modern-text-container {
+    max-width: 700px;
+    margin: 0 auto; /* قرار دادن در مرکز صفحه */
+    text-align: right; /* تراز بندی متن */
+}
+
+/* استایل‌دهی عنوان (Heading) */
+.modern-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #34495e; /* رنگ تیره اما جذاب (Deep Blue/Gray) */
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #3498db; /* یک خط آبی مدرن زیر عنوان */
+    display: inline-block; /* برای اینکه خط زیرین فقط به اندازه متن باشد */
+    letter-spacing: 0.5px; /* کمی فاصله بین حروف */
+}
+
+/* استایل‌دهی پاراگراف */
+.modern-paragraph {
+    font-size: 18px;
+    line-height: 1.8; /* فاصله خطوط بیشتر برای خوانایی بهتر */
+    color: #7f8c8d; /* رنگ خاکستری ملایم برای متن */
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.05); /* سایه متنی بسیار ظریف و ملایم */
+    padding: 10px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', Tahoma, sans-serif; /* فونت را به سلیقه خود تغییر دهید */
+    direction: rtl; /* برای فارسی، جهت از راست به چپ */
+}
+
+/* استایل هدر اصلی */
+.main-header {
+    background-color: #ffffff; /* پس‌زمینه سفید */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* یک سایه ملایم و زیبا */
+    padding: 15px 50px; /* فضای داخلی بالا/پایین و چپ/راست */
+    display: flex; /* استفاده از Flexbox برای مرتب‌سازی */
+    justify-content: space-between; /* پخش کردن آیتم‌ها (لوگو، منو، دکمه) */
+    align-items: center; /* تراز کردن عمودی در مرکز */
+}
+
+/* استایل لوگو */
+.logo h1 {
+    font-size: 24px;
+    color: #3498db; /* رنگ آبی جذاب */
+    margin: 0;
+}
+
+.logo a {
+    text-decoration: none;
+}
+
+/* استایل منوی ناوبری */
+.main-nav ul {
+    list-style: none; /* حذف نقطه‌های لیست */
+    display: flex; /* مرتب کردن آیتم‌های منو به صورت افقی */
+}
+
+.main-nav li {
+    margin: 0 15px; /* فاصله بین آیتم‌های منو */
+}
+
+.main-nav a {
+    text-decoration: none; /* حذف خط زیر لینک‌ها */
+    color: #333333;
+    font-size: 16px;
+    transition: color 0.3s; /* انیمیشن برای تغییر رنگ */
+}
+
+.main-nav a:hover {
+    color: #3498db; /* تغییر رنگ هنگام نگه داشتن ماوس */
+}
+
+/* استایل دکمه CTA (فراخوان به عمل) */
+.button {
+    text-decoration: none;
+    background-color: #2ecc71; /* رنگ سبز برای جلب توجه */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px; /* گوشه‌های گرد */
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border: none;
+}
+
+.button:hover {
+    background-color: #27ae60; /* تیره شدن رنگ هنگام هاور */
+}
+
+/* --- ریسپانسیو (اختیاری اما بسیار مهم) --- */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column; /* در صفحات کوچک به صورت عمودی نمایش داده شوند */
+        padding: 15px;
+    }
+
+    .main-nav ul {
+        flex-direction: column; /* منو هم عمودی شود */
+        margin-top: 10px;
+    }
+
+    .main-nav li {
+        margin: 5px 0; /* فاصله عمودی بین لینک‌ها */
+        text-align: center;
+    }
+
+    .cta-button {
+        margin-top: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #fff;
+  color: #333;
+  font-family: "Vazir", Tahoma, sans-serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.6;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+/* هدر */
+.site-header {
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 16px;
+}
+.main-nav a {
+  padding: 8px;
+  border-radius: 6px;
+}
+.main-nav a:hover {
+  background: #f5f5f5;
+}
+.search {
+  display: flex;
+  gap: 8px;
+}
+.search input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.search button {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* تصاویر دایره‌ای */
+.carousel-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 12px 0;
+}
+.carousel-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+.carousel-caption {
+  display: block;
+  text-align: center;
+  margin-top: 6px;
+  color: #666;
+}
+
+/* محتوای اصلی */
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 24px 0;
+}
+.section-title {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+.card {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card-media {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.card-body {
+  padding: 14px;
+}
+.card-title {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.card-text {
+  color: #666;
+  font-size: 0.95rem;
+}
+.card-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+.meta-item {
+  color: #333;
+}
+
+/* دو مقاله کنار هم */
+.grid.two-up {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 8px;
+}
+
+/* ستون کناری */
+.sidebar {
+  display: grid;
+  gap: 20px;
+}
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+.newsletter input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.btn-primary {
+  padding: 10px 14px;
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  filter: brightness(0.95);
+}
+.thumb-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+.thumb-list li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.thumb-list img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+.thumb-text h4 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.thumb-text p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* دنبال کردن */
+.socials {
+  display: flex;
+  gap: 10px;
+}
+.social-btn {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  background: #fff;
+  font-weight: bold;
+  color: #333;
+}
+.social-btn:hover {
+  background: #f5f5f5;
+}
+
+/* فوتر */
+.site-footer {
+  border-top: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+  color: #666;
+}
+
+/* واکنش‌گرا */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .header-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .grid.two-up {
+    grid-template-columns: 1fr;
+  }
+}
